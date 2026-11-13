@@ -5,6 +5,8 @@
 \usepackage{hyperref}
 \usepackage{changepage}
 \usepackage{tikz}
+\pdfcompresslevel=9
+\pdfobjcompresslevel=3
 
 \pagestyle{empty}
 
@@ -74,7 +76,6 @@
 			\begin{tabular}{@{}l@{}}
 				Bash \\
 				C++ \\
-				C\# \\
 				Python \\
 				SQL \\
 			\end{tabular}
@@ -82,10 +83,9 @@
 		&
 		{\small % Data
 			\begin{tabular}{@{}l@{}}
-				ACID APIs \\
 				CRUD \\
 				PostgreSQL \\
-				REST \\
+				REST APIs \\
 				Redis \\ 
 			\end{tabular}
 		}
@@ -103,7 +103,6 @@
 		{\small % Tools
 			\begin{tabular}{@{}l@{}} 
 				AI Harnesses \\ 
-				CLI-navigation \\
 				CI/CD \\
 				Docker \\
 				vim \\
@@ -129,24 +128,26 @@
 	\vspace{-0.65em}
 	
 	\work
-	{Quantiative Researcher — Full-Stack}
+	{Quantitative Researcher — Full-Stack}
 	{Vancouver, BC}
-	{Private Practice: River Wealth}
-	{11/2024 - Ongoing}
+	{River Wealth / Aligned Capital Partners}
+	{11/2024 - 8/2026}
 	{Q: What data exists that might let us predict stock growth and market behaviour?}
 	{
-		\item Built production data pipelines scraping daily performance metrics for over 45,000 financial instruments with Redis, Celery workers, and Celery-Beat scheduling within a Django framework.
+		\item Built production \textbf{data pipelines} scraping daily performance metrics for over 45,000 securities with Redis, Celery workers, and Celery-Beat scheduling within a Django framework.
 		
-		\item Designed fault-tolerance infrastructure to accommodate unreliable external data sources, surfacing errors via journalctl log tracking on across stratified fault levels.
+		\item Extended a PostgreSQL database into user-facing tools through \textbf{API endpoints} and UI design. 
 		
-		\item Fully provisioned the office's IT stack through the configuration of a headless local linux server's systemd files through SSH, ensuring maximal uptime of the data engine.
+		\item Designed fault-tolerant infrastructure to accommodate unreliable external data sources, surfacing errors via journalctl \textbf{log tracking} across fault tiers.
+		
+		\item Fully provisioned the office's \textbf{IT stack} through the configuration of a headless local linux server's systemd files through \textbf{SSH}, ensuring maximal reliability for the data engine.
 		
 %		\item Implemented \textbf{stateful retry and validation} logic across ingestion workflows, ensuring fault tolerance, deduplication, and data consistency under unreliable external data sources.
 %		
 %		\item Configured a \textbf{headless Linux}-based server stack (Fedora, Gunicorn, Nginx) to host a Django application, enabling internal access to data analytics and automation tools.
 		
 %		\item Designed and operated a\textbf{ CI/CD-like deployment} pipeline using Git-based workflows, automated validation tests, and SSH/rsync-based artifact synchronization to a headless Linux environment.
-		\item Developed bash-based CI/CD tooling using rsync, git, and custom logic to validate code stability when pushing changes from development environments to production. 
+		\item Developed bash-based \textbf{CI/CD} tooling using rsync, git, and custom logic to validate code stability when pushing changes from development environments to production. 
 		
 		\item \textbf{Automated 20\%} of company-wide workload through Python scripting and process standardization.
 	}
@@ -160,7 +161,7 @@
 	{
 		\item Automated hardware validation processes by leveraging IoT microcontrollers and PLC systems, streaming test data into \textbf{cloud-connected repositories} for analysis.
 		
-		\item Built high-throughput data analysis workflows in MATLAB for multi-million-point datasets, \textbf{reducing validation time by over 600\%}.
+		\item Built test-validation workflows in MATLAB for multi-million-point datasets, \textbf{reducing labour time to 15\%} of pre-script duration.
 	}
 		
 	
