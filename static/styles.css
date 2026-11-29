@@ -631,6 +631,16 @@ main {
 /* 3D model preview pop-up (cadArchive) */
 .files-table img.model-preview {
   cursor: zoom-in;
+  transition: transform 0.2s ease;
+}
+
+/* Gentle shift to the right on hover */
+.files-table img.model-preview:hover {
+  transform: translateX(6px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .files-table img.model-preview { transition: none; }
 }
 
 /* --- Windows 2000-style bevel border (pop-up only) --- */
