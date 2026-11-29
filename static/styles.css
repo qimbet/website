@@ -627,3 +627,52 @@ main {
     color: var(--base3);
 }
 
+
+/* 3D model preview pop-up (cadArchive) */
+.files-table img.model-preview {
+  cursor: zoom-in;
+}
+
+/* --- Windows 2000-style bevel border (pop-up only) --- */
+:root {
+  --w-light: #ffffff;
+  --w-mid: #808080;
+  --w-dark: #404040;
+}
+
+#model-dialog {
+  width: min(90vw, 760px);
+  margin: auto;
+  padding: 0;
+  background: var(--base3);
+  border: 4px solid;
+  border-color: var(--w-light) var(--w-dark) var(--w-dark) var(--w-light);
+  border-radius: 0;
+  box-shadow: 1px 1px 0 #000;
+  overflow: hidden;
+}
+
+#model-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.55);
+}
+
+#model-dialog model-viewer {
+  display: block;
+  width: 100%;
+  height: min(70vh, 560px);
+  /* Same gradient as the preview PNGs */
+  background: linear-gradient(to bottom, #3e3e6d, #8b8ba2);
+  --poster-color: transparent;
+}
+
+#model-dialog .model-hint {
+  margin: 0;
+  padding: 0.5rem;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+/* Hide "Additional resources" boxes that have no links */
+.files-addendum:not(:has(li)) {
+  display: none;
+}
