@@ -472,28 +472,31 @@ main {
    --- CV ---
    ========================= */
 .pdf-container {
-  position: relative;
   width: 100%;
   max-width: 1200px;  /* expand to most of available space */
   margin: auto;
-  height: 85vh;        /* take most of viewport height */
-  border: 1px solid var(--base0);
-  /* overflow: hidden;    */
-  border-radius: 8px;
 }
 
 .pdf-viewer {
+  display: block;
   width: 100%;
-  height: 100%; 
-  border: none;
+  height: 80vh;        /* fixed height so iOS Safari can't stretch it */
+  border: 1px solid var(--base0);
+  border-radius: 8px;
+}
+
+/* Buttons sit below the viewer, in normal flow, so they are always visible
+   (iOS Safari ignores iframe sizing for PDFs and hid the old overlay button). */
+.pdf-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
 }
 
 .pdf-download {
-  position: absolute;
-  bottom: 1rem;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 10;
+  text-decoration: none;
 }
 
 .pdf-download button {
