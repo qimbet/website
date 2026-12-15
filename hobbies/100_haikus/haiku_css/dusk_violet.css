@@ -1,0 +1,5 @@
+body {
+  --text: #efe6f2;
+  --bg:
+    linear-gradient(to bottom, #1a1030 0%, #0a0614 60%, #020105 100%);
+}

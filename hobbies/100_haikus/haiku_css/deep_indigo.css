@@ -1,0 +1,5 @@
+body {
+  --text: #e8e6f5;
+  --bg:
+    radial-gradient(circle at 50% 0%, rgba(70,60,140,0.18), transparent 65%), linear-gradient(to bottom, #07061a 0%, #020208 100%);
+}
