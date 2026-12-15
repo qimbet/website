@@ -34,5 +34,11 @@
     "id": 4,
     "lines": ["O the setting sun", "Tracing the bellies of clouds", "Day's light flows away"],
     "theme": "default.css"
+  },
+
+  {
+    "id": 5,
+    "lines": ["Watch the apartments", "See how the many windows", "One by one go out"],
+    "theme": "default.css"
   }
 ]
