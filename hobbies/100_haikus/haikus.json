@@ -40,5 +40,23 @@
     "id": 5,
     "lines": ["Watch the apartments", "See how the many windows", "One by one go out"],
     "theme": "default.css"
+  },
+
+  {
+    "id": 6,
+    "lines": ["Counting out its chirps", "A cricket sings to the sky", "Greeting every star"],
+    "theme": "default.css"
+  },
+
+  {
+    "id": 7,
+    "lines": ["Patter of rainfall", "Invisible in the dark", "Drums a lullaby"],
+    "theme": "default.css"
+  },
+
+  {
+    "id": 8,
+    "lines": ["Bats scream very loud", "But we mostly can't hear them", "Be grateful for that"],
+    "theme": "default.css"
   }
 ]
