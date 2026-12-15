@@ -28,5 +28,11 @@
       "Which is when I sleep "
     ],
     "theme":"starry_night.css"
+  },
+
+  {
+    "id": 4,
+    "lines": ["O the setting sun", "Tracing the bellies of clouds", "Day's light flows away"],
+    "theme": "default.css"
   }
 ]
