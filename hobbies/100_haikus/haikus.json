@@ -64,5 +64,11 @@
     "id": 9,
     "lines": ["Fresh snow; thick, heavy", "White, white, streetlights overhead", "No other footsteps"],
     "theme": "default.css"
+  },
+
+  {
+    "id": 10,
+    "lines": ["Painted sky above", "Vibrant colours of the day", "Coalesce to black"],
+    "theme": "default.css"
   }
 ]
